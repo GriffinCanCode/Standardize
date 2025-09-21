@@ -1,0 +1,40 @@
+{
+  "general": {
+    "max_line_length": 120,
+    "indent_style": "spaces",
+    "indent_size": 2,
+    "format_on_save": true,
+    "incremental": true,
+    "respect_gitignore": true,
+    "parallel_workers": null
+  },
+  "rust": {
+    "enabled": true,
+    "edition": "2021",
+    "format_strings": true,
+    "normalize_doc_attributes": true,
+    "merge_derives": true
+  },
+  "python": {
+    "enabled": true,
+    "line_length": 88,
+    "quote_style": "single",
+    "normalize_quotes": true,
+    "skip_string_normalization": false
+  },
+  "typescript": {
+    "enabled": true,
+    "semicolons": false,
+    "trailing_commas": "all",
+    "quote_props": "consistent",
+    "bracket_spacing": false
+  },
+  "javascript": {
+    "enabled": true,
+    "semicolons": false,
+    "trailing_commas": "all", 
+    "quote_props": "consistent",
+    "bracket_spacing": false
+  },
+  "plugins": {}
+}
